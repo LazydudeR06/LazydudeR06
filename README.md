@@ -30,3 +30,4 @@ I'm a **CSE undergrad** at Jorhat Engineering College who blends **UI/UX design*
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abhinavneog12@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhinav-neog-abh1)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LazydudeR06)
+<img width="763" height="810" alt="image" src="https://github.com/user-attachments/assets/062473cd-892c-428d-8d6b-1e402ab2b2d6" />
